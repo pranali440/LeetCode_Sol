@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pranali440/LeetCode_Sol/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/pranali440/LeetCode_Sol/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/pranali440/LeetCode_Sol/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/pranali440/LeetCode_Sol/tree/master/0069-sqrtx) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pranali440/LeetCode_Sol/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/pranali440/LeetCode_Sol/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/pranali440/LeetCode_Sol/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pranali440/LeetCode_Sol/tree/master/0002-add-two-numbers) |
 | [0622-design-circular-queue](https://github.com/pranali440/LeetCode_Sol/tree/master/0622-design-circular-queue) |
 ## Design
 |  |
